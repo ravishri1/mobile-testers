@@ -543,6 +543,7 @@ jobs:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           BLOCK_HOSTS: ${{ inputs.block_hosts }}
           RECORD_VIDEO: ${{ inputs.record_video }}
+          TEST_HEADER: ${{ secrets.WEB_TEST_HEADER }}
         run: bash scripts/web/run_agent.sh
 
       # The agent can Write (and the app's build code can write) to the workspace, and this step

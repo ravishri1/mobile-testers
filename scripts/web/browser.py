@@ -100,6 +100,13 @@ class Browser:
             blocked = lambda url: host_blocked(url, self.hosts)  # noqa: E731
             self.context.route(blocked, self._block)
             self.context.route_web_socket(blocked, lambda ws: ws.close())
+        name, _, value = env.get("TEST_HEADER", "").partition(":")
+        if name.strip() and value.strip():  # lets the site's own bot rule recognise the tester; sent to WEB_URL's host only
+            hdr = {name.strip(): value.strip()}
+            self.context.route(
+                lambda url: (urlsplit(url).hostname or "").lower() == self.home,
+                lambda route: route.fallback(headers={**route.request.headers, **hdr}),
+            )
         self._watch(self.context.new_page(), opened=False)
         self.context.on("page", self._watch)  # after the first page: only tabs the site opens
         try:
