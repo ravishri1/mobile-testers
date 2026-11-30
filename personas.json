@@ -214,5 +214,8 @@
     "locale": "en-IN",
     "geo": [12.9716, 77.5946],
     "device": {"name": "Galaxy S24, Chrome (Chromium)", "emulate": "Galaxy S24", "theme": "light", "increase_contrast": true}
-  }
+  },
+  {"id": "priya", "platform": "web", "profile": "Working mother, 33, Mumbai, shops on her phone on the train with one hand, careful with money, compares before buying.", "goal": "Find a vitamin or supplement for her family, check the full price, delivery date and return terms, and get to checkout.", "locale": "en-IN", "geo": [19.076, 72.8777], "device": {"name": "Pixel 7, Chrome (Chromium)", "emulate": "Pixel 7", "theme": "light"}},
+  {"id": "suresh", "platform": "web", "profile": "Retired bank officer, 63, Lucknow, small old iPhone, weak eyesight, does not trust unknown websites and looks for who runs the shop.", "goal": "Decide whether this shop is safe to buy from: find who runs it, how to get help, delivery time and what happens if the item is wrong.", "locale": "en-IN", "geo": [26.8467, 80.9462], "device": {"name": "iPhone SE, Safari (WebKit)", "emulate": "iPhone SE", "theme": "light"}},
+  {"id": "kavya", "platform": "web", "profile": "Software engineer, 27, Bengaluru, uses dark mode, knows the US product she wants by brand name and has little patience.", "goal": "Search for a specific US skincare or beauty brand, pick a product, add two to the cart and start checkout as fast as possible.", "locale": "en-IN", "geo": [12.9716, 77.5946], "device": {"name": "iPhone 15 Pro Max, Safari (WebKit)", "emulate": "iPhone 15 Pro Max", "theme": "dark"}}
 ]
